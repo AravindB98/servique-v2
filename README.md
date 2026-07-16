@@ -102,3 +102,36 @@ Production hardening included: helmet security headers, CORS allowlist, rate lim
 
 The original proposal, UML class diagram, and architecture diagram live in the
 [v1 folder](https://github.com/AravindB98/Projects/tree/main/ServiQue%20-Service%20Booking%20System) of the Projects repo.
+
+---
+
+## 🧒 Explain Like I'm 5
+
+A booking website for local services (think: find a plumber, pick a slot, book it) — rebuilt from a 2019 desktop-app class project into a modern, production-grade web platform with proper security, tests, and deployment.
+
+## 🧰 Tech Stack
+
+TypeScript · Node.js + Express · Prisma ORM · React SPA · JWT auth with RBAC · Docker · CI
+
+## 🌍 Real-Life Applications
+
+- Ready-to-adapt service marketplace / booking platform
+- Case study of modernizing a legacy Java Swing app to a web stack
+- Portfolio-grade full-stack reference implementation
+
+## 🤝 Contributing
+
+Contributions of every size are welcome!
+
+1. ⭐ **Star this repo** — it helps more people discover the project.
+2. 🍴 **Fork it** and create a feature branch (`git checkout -b feature/your-idea`).
+3. Commit your changes with clear messages.
+4. Open a Pull Request describing what you improved and why.
+
+Found a bug or have an idea? [Open an issue](https://github.com/AravindB98/servique-v2/issues). And if this project helped you, please **star ⭐ and fork 🍴** — it genuinely helps the project grow.
+
+## 🔭 Future Scope
+
+- Payments integration (Stripe)
+- Provider calendars and availability sync
+- Mobile-friendly PWA
